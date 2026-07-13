@@ -1,5 +1,6 @@
 
 // spawn-at-startup "waybar"
-spawn-sh-at-startup "qs -p ~/.config/niri/qs/qs_bar.qml"
-spawn-sh-at-startup "swaybg -i /home/jpresa/Pictures/walls/nier_dark.png -m fill"
+// spawn-sh-at-startup "qs -p ~/.config/niri/qs/qs_bar.qml"
+// spawn-sh-at-startup "swaybg -i /joeysacct/jpresa/Pictures/walls/nier_dark.png -m fill"
+spawn-at-startup "noctalia"
 

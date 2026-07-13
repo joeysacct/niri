@@ -15,11 +15,11 @@ layout {
 
     focus-ring {
         // off
-        width 2
+        width 3
 
         // Color of the ring on the active monitor.
-        // active-color "#9ccfd8"
-        active-color "#cf6440"
+        active-color "#8fbcbb"
+        // active-color "#cf6440"
         // inactive-color "#26233a"
 
         // active-gradient from="#80c8ff" to="#c7ff7f" angle=45

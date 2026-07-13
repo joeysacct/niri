@@ -59,6 +59,13 @@ binds {
     Mod+Shift+8 { move-column-to-workspace 8; }
     Mod+Shift+9 { move-column-to-workspace 9; }
 
+    // monitor cycling
+    Mod+Ctrl+Left {focus-monitor-left; }
+    Mod+Ctrl+Right {focus-monitor-right; }
+    Mod+Shift+Ctrl+Left { move-window-to-monitor-left; }
+    Mod+Shift+Ctrl+Right { move-window-to-monitor-right; }
+
+
     // Cycle through widths set in preset-column-widths.
     Mod+R { switch-preset-column-width; }
     // Cycling through the presets in reverse order is also possible.
